@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.995,
+  "precision": 0.9953,
+  "recall": 0.995,
+  "f1_score": 0.9949,
+  "if_binary_accuracy": 0.9426,
+  "train_samples": 18750,
+  "test_samples": 6250,
+  "n_features": 41
+}
